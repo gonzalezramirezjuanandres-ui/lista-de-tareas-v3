@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<title>Sistema de Tareas Avanzado</title>
+<link rel='stylesheet' href='styles.css'>
+</head>
+<body>
+<div class='container'>
+<h1> Sistema de Gestión de Tareas</h1>
+<!-- Pestañas para cambiar de vista -->
+<div class='tabs'>
+<button class='tab active' onclick='cambiarVista("lista")'>
+Lista</button>
+<button class='tab' onclick='cambiarVista("calendario")'>
+Calendario</button>
+<button class='tab' onclick='cambiarVista("estadisticas")'>
+Estadísticas</button>
+</div>
+<!-- Vista de Lista (la principal) -->
+<div id='vista-lista' class='vista active'>
+<!-- Formulario complejo -->
+<div class='formulario-avanzado'>
+<input type='text' id='input-tarea' placeholder='¿Qué necesitas
+hacer?'>
+<select id='input-prioridad'>
+<option value='baja'>Baja</option>
+<option value='media' selected>Media</option>
+<option value='alta'>Alta</option>
+</select>
+<select id='input-categoria'>
+<option value='personal'>Personal</option>
+<option value='trabajo'>Trabajo</option>
+<option value='estudios'>Estudios</option>
+<option value='hogar'>Hogar</option>
+</select>
+<input type='date' id='input-fecha'>
+<input type='text' id='input-etiquetas' placeholder='Etiquetas
+(separadas por coma)'>
+<button onclick='agregarTarea()'>➕ Agregar</button>
+</div>
+<!-- Filtros complejos -->
+<div class='filtros-complejos'>
+<!-- Aquí irían todos los filtros del Ejemplo 2 + más -->
+</div>
+<!-- Lista de tareas -->
+<div id='lista-tareas'></div>
+</div>
+<!-- Vista de Calendario -->
+<div id='vista-calendario' class='vista'>
+<div id='calendario'></div>
+</div>
+<!-- Vista de Estadísticas -->
+<div id='vista-estadisticas' class='vista'>
+<div id='estadisticas'></div>
+</div>
+<!-- Modal para editar tarea -->
+<div id='modal-editar' class='modal'>
+<!-- Formulario de edición completo -->
+</div>
+</div>
+<script src='app.js'></script>
+</body>
+</html>
